@@ -1,0 +1,19 @@
+@media (max-width: 768px) {
+    .user-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    #heading{
+        font-size: 2rem;
+        margin-bottom: 2rem;
+    }
+    #searchInput{
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .user-container {
+        grid-template-columns: 1fr;
+        padding: 1rem;
+    }
+}
